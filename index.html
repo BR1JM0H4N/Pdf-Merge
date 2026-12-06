@@ -765,7 +765,7 @@
         run++; busy = false; outBlob = null; err = ''; bar.classList.remove('busy');
       }
 
-      async function addFiles(fl) {
+     window.addFiles = async function (fl) {
         const pdfs = [...fl].filter(f => /pdf$/i.test(f.type) || /\.pdf$/i.test(f.name));
         for (const f of pdfs) {
           const it = {
